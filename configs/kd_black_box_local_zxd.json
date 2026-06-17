@@ -1,0 +1,24 @@
+{
+  "job_type": "kd_black_box_local",
+  "dataset": {
+    "labeled_path": "/mnt/code/zhaoxudong03/Train/easydistill/datas/am-thinking-25w-concat-rw-livebench-23w.json",
+    "template" : "/mnt/code/zhaoxudong03/Train/easydistill/configs/chat_template/chat_template_kd.jinja",
+    "seed": 42
+  },
+  "models": {
+    "student": "/opt/users/models/Qwen3-8B"
+  },
+  "training": {
+    "output_dir": "/mnt/data2136/zxd/58_sft/easydistill",
+    "num_train_epochs": 3,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "max_length":4096,
+    "save_strategy": "epoch",
+    "logging_steps": 10,
+    "learning_rate": 8e-5,
+    "weight_decay": 0.05,
+    "warmup_ratio": 0.1,
+    "lr_scheduler_type": "cosine"
+  }
+}

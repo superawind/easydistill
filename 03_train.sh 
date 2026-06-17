@@ -1,0 +1,3 @@
+accelerate launch  --num_processes 8 \
+--config_file /mnt/code/zhaoxudong03/Train/easydistill/configs/accelerate_configs/deepspeed_zero2.yaml /mnt/code/zhaoxudong03/Train/easydistill/easydistill/kd/train.py \
+--config /mnt/code/zhaoxudong03/Train/easydistill/configs/kd_black_box_local_zxd.json
